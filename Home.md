@@ -2,5 +2,5 @@ Welcome to the Straulemann - Marnell collaboration wiki!
 
 Select a flight below:
 
-[Basic Plus](Basic Plus)
-[Open](Open)
+- [Basic Plus](Basic_Plus)
+- [Open](Open)
