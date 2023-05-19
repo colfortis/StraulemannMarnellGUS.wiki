@@ -10,4 +10,4 @@ Choose an opening bid to explore:
   - A hand with 4441 shape and not short diamonds, 11 to 16-
   - A hand with 6+ diamonds, and no 5-card major, 11 to 16-
 
-- [1♥](one_heart) or [1♠](one_spade): 5+M with shortness, strength or both majors. Opening is described exactly in GUS. Relays are exactly the same as GUS too, but some followup bidding is not as described in GUS. The opening will not contain a 5332 shape, nor will it show a 5422 shape with a 12-13 point hand unless both majors are held. Almost always promises extra shape and/or strength. Shows 11 to 16- points, typically.
+  - [1♥](one_heart) or [1♠](one_spade): 5+M with shortness, strength or both majors. Opening is described exactly in GUS. Relays are exactly the same as GUS too, but some followup bidding is not as described in GUS. The opening will not contain a 5332 shape, nor will it show a 5422 shape with a 12-13 point hand unless both majors are held. Almost always promises extra shape and/or strength. Shows 11 to 16- points, typically.
