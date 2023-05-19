@@ -1,3 +1,4 @@
 Choose an opening bid to explore:
 
-[One ♣](Basic_plus/one_club)
+- [One ♣](one_club)
+- [One ◆](basic_plus_one_diamond)
